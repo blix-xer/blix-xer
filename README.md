@@ -80,12 +80,12 @@ const blix = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/blix-xer/Nora-x-md">Nora-x-md</a></h3>
-      WhatsApp bot project.
+      <h3><a href="https://github.com/blix-xer/letters">Letters</a></h3>
+      A mobile-first interactive letter experience built with a responsive animated interface.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/blix-xer/Cosmo">Cosmo</a></h3>
-      Open-source software project.
+      <h3><a href="https://github.com/blix-xer/music-streaming-platform">BLIXIFY · Music Streaming</a></h3>
+      Cross-platform music streaming application foundation built with React Native, Expo and TypeScript.
     </td>
   </tr>
 </table>
